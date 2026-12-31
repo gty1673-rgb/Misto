@@ -2,9 +2,19 @@
 
 **Supplementary civil-safety notifications for Ukrainian cities.**
 
-Misto is a working Android application that helps civilians notice relevant public-safety information for a city they configure. The preserved stable release is **4.2.0**. Its goal is to make information more accessible   while respecting user privacy and the limitations of automated classification.
+Misto is a working Android application that helps civilians notice relevant public-safety information for a city they configure. The preserved stable release is **4.2.0**. Its goal is to make information more accessible while respecting user privacy and the limitations of automated classification.
 
 > **Safety:** Misto supplements official civil-protection alerts. It never replaces them. A missing notification is not an all-clear. AI, source reports, connectivity and delivery can fail. Always follow official guidance.
+
+## Documentation
+
+[Architecture](ARCHITECTURE.md) · [Test evidence](TESTING.md) · [Release notes](RELEASE-4.2.0.md) · [Version history](CHANGELOG.md) · [Maintainer statement](MAINTAINERS.md)
+
+[Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Source and licensing](THIRD-PARTY.md) · [Publication checklist](PUBLICATION-CHECKLIST.md)
+
+![Archived Misto 4.1.0 interface preview with demonstration values](interface-preview-4.1.0.png)
+
+*Historical 4.1.0 interface preview. It is not a screenshot of 4.2.0 and does not establish adoption.*
 
 ## Product overview
 
