@@ -6,6 +6,12 @@ Misto is a working Android application that helps civilians notice relevant publ
 
 > **Safety:** Misto supplements official civil-protection alerts. It never replaces them. A missing notification is not an all-clear. AI, source reports, connectivity and delivery can fail. Always follow official guidance.
 
+## Humanitarian impact
+
+Misto grew out of a practical need for civilian safety in Ukraine. A related city-specific Telegram bot developed by the maintainer has repeatedly delivered warnings to people in Dnipro. The maintainer reports that these notifications have helped residents take protective action and believes they may have saved lives. These reports have not been independently verified, and no number of lives saved or users reached is claimed.
+
+The purpose of Misto is to make this supplementary safety tool accessible to residents of other Ukrainian cities. When timely and accurate information helps someone respond to danger, it can make a meaningful difference. Stable maintenance, privacy, reliable testing and clear communication of limitations are therefore especially important. The project seeks long-term support for an existing working product; official civil-protection alerts remain essential.
+
 ## Documentation
 
 [Architecture](ARCHITECTURE.md) · [Test evidence](TESTING.md) · [Release notes](RELEASE-4.2.0.md) · [Version history](CHANGELOG.md) · [Maintainer statement](MAINTAINERS.md)
@@ -55,6 +61,8 @@ Do not include credentials, session files, personal identifiers, private message
 ## Українською
 
 **Місто** — готовий Android-застосунок для додаткових сповіщень цивільної безпеки в обраному місті України. Збережена стабільна версія — **4.2.0**. Він підтримує персональні налаштування, фонову роботу, аналіз тексту та доставку сповіщень через Telegram.
+
+**Гуманітарна мета.** Створений автором окремий бот для Дніпра неодноразово надсилав мешканцям попередження. За повідомленням автора, ці сповіщення допомагали людям вчасно реагувати на небезпеку та могли врятувати життя. Незалежної перевірки цих випадків і підтвердженої кількості врятованих людей немає. «Місто» поширює цей підхід на інші міста України.
 
 **Важливо:** застосунок доповнює офіційні сповіщення цивільного захисту та не замінює їх. Відсутність повідомлення не означає безпеку. Завжди дотримуйтеся офіційних рекомендацій.
 
